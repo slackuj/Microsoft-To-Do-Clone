@@ -1,0 +1,43 @@
+.task-incomplete-container{
+    position: relative;
+    display: inline-flex;
+}
+.task-incomplete-hover-circle {
+    display: none;
+}
+.task-incomplete-circle {
+    display: block;
+    cursor: pointer;
+}
+.task-incomplete-container:hover .task-incomplete-hover-circle {
+    display: block;
+    cursor: pointer;
+}
+.task-incomplete-container:hover .task-incomplete-circle {
+    display: none;
+}
+.task-complete-circle, .important {
+    color: #2564cf;
+    cursor: pointer;
+}
+.completion-btn-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+
+.task-incomplete-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-complete-circle,
+.task-incomplete-circle,
+.task-incomplete-hover-circle {
+    font-size: 20px;
+    flex-shrink: 0;
+}
